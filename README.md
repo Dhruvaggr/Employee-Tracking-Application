@@ -1,4 +1,8 @@
-# Initial Architectural Design
+# Employee Tracking System
+
+## Project Structure
+
+```text
 employee-tracking/
 │
 ├── app/
@@ -35,9 +39,11 @@ employee-tracking/
 │   └── utils/
 │
 ├── tests/
+│
 ├── alembic/
+│
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-
+```
