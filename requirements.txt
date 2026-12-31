@@ -4,3 +4,4 @@ sqlalchemy
 asyncpg
 pydantic-settings
 alembic
+kafka-python 
